@@ -1,0 +1,24 @@
+{
+  "name": "05-lab-calculadora-grupo3",
+  "version": "1.0.0",
+  "description": "1. Maria Alejandra Lora\r 2. Santiago Castrillón Rojo\r 3. Andres Guzman\r 4. Miguel Angel Ospina",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/migue2509/LAB-CALCULADORA-GRUPO-3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/migue2509/LAB-CALCULADORA-GRUPO-3/issues"
+  },
+  "homepage": "https://github.com/migue2509/LAB-CALCULADORA-GRUPO-3#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
